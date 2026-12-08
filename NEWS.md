@@ -1,3 +1,15 @@
+# stocksmart 0.0.99
+
+Data pull: December 08, 2026
+
+### Summaries added 
+
+* Black sea bass - Mid-Atlantic Coast (167687): 2025
+
+### Time series added 
+
+* Black sea bass - Mid-Atlantic Coast (167687): 2025
+
 # stocksmart 0.0.98
 
 Data pull: October 27, 2026
